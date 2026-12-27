@@ -1,7 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Notepad++ 8.9.9.1 logo" width="96"></p>
 <h1 align="center">Notepad++ 8.9.9.1</h1>
 <p align="center">Free GPL source code editor for Windows with syntax highlighting for 80+ languages, split view and a plugin system</p>
-<p align="center"><b>Notepad++ 8.9.9.1 8.9.9.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Notepad++ 8.9.9.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL-3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
