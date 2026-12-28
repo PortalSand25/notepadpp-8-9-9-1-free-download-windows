@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Notepad++ 8.9.9.1 logo" width="96"></p>
 <h1 align="center">Notepad++ 8.9.9.1</h1>
 <p align="center">Free GPL source code editor for Windows with syntax highlighting for 80+ languages, split view and a plugin system</p>
-<p align="center"><b>Notepad++ 8.9.9.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Notepad++ 8.9.9.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL-3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-8.9.9.1-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,33 +20,34 @@ Under the hood the editor runs Scintilla 5.6.9 with Lexilla 5.5.5 and Boost 1.92
 
 ## Screenshots
 
-![Notepad++ 8.9.1 on Windows 11 showing a PHP file in a split view with the second pane on the right and auto-completion active](screenshots/notepadpp_main_window.png)
+![Notepad++ 8.9.1 on Windows 11 showing a PHP file in a split view with the second pane on the right and auto-completion active](screenshots/notepadpp-2026-2.png)
 
-![Notepad++ About dialog listing the GNU General Public License version 3](screenshots/notepadpp_about.png)
+![Notepad++ About dialog listing the GNU General Public License version 3](screenshots/notepadpp-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Syntax highlighting for 80+ languages:** C, C++, C#, Java, JavaScript, TypeScript, Python, PHP, SQL, PowerShell, batch, INI, YAML, Markdown, JSON, XML and dozens more are built in. User Defined Languages let you add a language without writing any code, and 8.9.9 makes a UDL selectable as the default for new documents.
-
 - **Tabbed multi-document editing:** Open as many files as you like in one window, drag tabs to reorder, pin the ones you keep, and use the Document Switcher (Ctrl+Tab) to jump between them. Files are tracked across sessions and reopened unchanged after a crash.
-
 - **Split view and synchronised scrolling:** Two panes on the same or different documents, side by side or stacked, with optional synchronised vertical and horizontal scrolling for comparing two revisions of a file.
-
 - **Search that handles projects:** Find in Files with regular expressions, filters by extension and directory, bookmarks, mark all matches and a results panel. 8.9.9 improves its performance on big trees and adds highlight-all-matches directly in the Find dialog. Folder as Workspace docks a project tree next to the editor.
-
 - **Macros, recording and shortcuts:** Record a macro, save it, bind it to a key composition and replay it on other files. Shortcut Mapper lets you rebind any menu command and print the whole keymap.
-
 - **Plugin system:** Plugins Manager installs from a signed list: Explorer, Converter, MIME Tools, NppExport, Compare, Document Map, NppExec, JSON Viewer and more. Plugins can add panels, menu items and languages through the NPPM messages API.
-
 - **Portable and MSI builds:** Besides the installer there is a portable ZIP, a portable 7z, a mini-portable build with no themes or extras, and an MSI for scripted deployment. 64-bit, 32-bit and ARM64 variants are published for each.
-
 - **Free software, no strings:** GPL v3, written by Don Ho and contributors, with no advertising, no telemetry, no account and no paid tier. Every download page also publishes SHA-256 digests and GPG signatures for verification.
 
-## How it works
+## What's new in 8.9.9.1
+
+- **Syntax highlighting for 80+ languages**
+- **Tabbed multi-document editing**
+- **Split view and synchronised scrolling**
+- **Search that handles projects**
+
+## How to install
 
 1. Press the download button on this page and pick the package on the landing page: x64 installer for a normal install, or the portable ZIP/7z if you want it on a USB stick.
 2. Run the installer, choose the interface language and the components, and finish. The installer offers to add Notepad++ to the Explorer context menu.
@@ -128,6 +131,13 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: notepadpp 2026 · notepadpp 2026 free download · notepadpp 2026 full version · notepadpp 2026 offline installer · notepadpp 2026 windows 11 · notepadpp 2026 windows 10 · notepadpp 2026 setup · notepadpp 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
