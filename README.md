@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_notepadpp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Notepad++ 8.9.9.1 is the current stable Windows build, released on 11 November 2026. It is the regression-fix release that followed 8.9.9 a few days earlier: pasting into virtual space in multi-paste mode works again, Folder as Workspace loads folders that contain symlinks, and saving under UAC in Administrator Protection mode no longer fails. It also adds highlight-all-matches to the Find dialog.
@@ -25,7 +25,7 @@ Under the hood the editor runs Scintilla 5.6.9 with Lexilla 5.5.5 and Boost 1.92
 ![Notepad++ About dialog listing the GNU General Public License version 3](screenshots/notepadpp-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_notepadpp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -129,7 +129,7 @@ Trademarks. All product names, logos, and brands referenced in this repository a
 No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_notepadpp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
