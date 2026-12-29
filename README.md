@@ -30,7 +30,6 @@ Under the hood the editor runs Scintilla 5.6.9 with Lexilla 5.5.5 and Boost 1.92
 
 ## Features
 
-
 - **Syntax highlighting for 80+ languages:** C, C++, C#, Java, JavaScript, TypeScript, Python, PHP, SQL, PowerShell, batch, INI, YAML, Markdown, JSON, XML and dozens more are built in. User Defined Languages let you add a language without writing any code, and 8.9.9 makes a UDL selectable as the default for new documents.
 - **Tabbed multi-document editing:** Open as many files as you like in one window, drag tabs to reorder, pin the ones you keep, and use the Document Switcher (Ctrl+Tab) to jump between them. Files are tracked across sessions and reopened unchanged after a crash.
 - **Split view and synchronised scrolling:** Two panes on the same or different documents, side by side or stacked, with optional synchronised vertical and horizontal scrolling for comparing two revisions of a file.
@@ -119,7 +118,6 @@ Use the download button on this page — it opens the Notepad++ 8.9.9.1 8.9.9.1 
 
 </details>
 
-
 ## Notes
 
 Independent distribution. This repository publishes a standalone package assembled by independent maintainers. It is not an official release from any third-party vendor and is not sponsored, endorsed by, or affiliated with any trademark holder whose product name may be referenced in this documentation.
@@ -131,9 +129,6 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="https://software-expert.cc/download_notepadpp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: notepadpp 2026 · notepadpp 2026 free download · notepadpp 2026 full version · notepadpp 2026 offline installer · notepadpp 2026 windows 11 · notepadpp 2026 windows 10 · notepadpp 2026 setup · notepadpp 2026 x64*
 
 ## Credits
 
