@@ -1,7 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Notepad++ 8.9.9.1 logo" width="96"></p>
-<h1 align="center">Notepad++ 8.9.9.1 — Free Download for Windows 10 and 11</h1>
+<h1 align="center">Notepad++ 8.9.9.1 for Windows 10 and 11 — Installer, MSI or Portable ZIP</h1>
 <p align="center">Free GPL source code editor for Windows with syntax highlighting for 80+ languages, split view and a plugin system</p>
-<p align="center"><b>Notepad++ 8.9.9.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
+<p align="center"><b>Notepad++ 8.9.9.1 — free download for Windows 10 and 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL-3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -10,13 +10,15 @@
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
+<p align="center"><b>Official download page:</b> <a href="https://notepad-plus-plus.org/downloads/v8.9.9.1/">notepad-plus-plus.org/downloads/v8.9.9.1</a></p>
+
 Notepad++ 8.9.9.1 is the current stable Windows build, released on 11 November 2026. It is the regression-fix release that followed 8.9.9 a few days earlier: pasting into virtual space in multi-paste mode works again, Folder as Workspace loads folders that contain symlinks, and saving under UAC in Administrator Protection mode no longer fails. It also adds highlight-all-matches to the Find dialog.
 
 Under the hood the editor runs Scintilla 5.6.9 with Lexilla 5.5.5 and Boost 1.92.0. The 8.9 branch patched several memory issues (WM_COPYDATA sender authentication, a heap disclosure, a TOCTOU window when saving temp files under UAC, and a heap buffer overflow in the MIME Tools SAML decoder), added a configurable dialog font, moved the Incremental Search bar option to the top, and reworked the Clipboard History panel. Builds come as x64, 32-bit x86 and ARM64 installers, portable ZIP/7z archives, a mini-portable 7z and an MSI, all signed with the project's GPG key.
 
 ## Screenshots
 
-![Notepad++ 8.9.1 on Windows 11 showing a PHP file in a split view with the second pane on the right and auto-completion active](screenshots/notepadpp-2026-2.png)
+![Notepad++ 8.9.1 (earlier build) on Windows 11 showing a PHP file in a split view with the second pane on the right and auto-completion active](screenshots/notepadpp-2026-2.png)
 
 ![Notepad++ About dialog listing the GNU General Public License version 3](screenshots/notepadpp-2026-1.png)
 
@@ -40,7 +42,7 @@ Under the hood the editor runs Scintilla 5.6.9 with Lexilla 5.5.5 and Boost 1.92
 
 ## How to install
 
-1. Press the download button on this page and pick the package on the landing page: x64 installer for a normal install, or the portable ZIP/7z if you want it on a USB stick.
+1. Pick the package on the official download page: x64 installer for a normal install, or the portable ZIP/7z if you want it on a USB stick.
 2. Run the installer, choose the interface language and the components, and finish. The installer offers to add Notepad++ to the Explorer context menu.
 3. Open a file with File -> Open or drag it onto the window. Pick the language from the Language menu if the extension is unknown, or define a User Defined Language.
 4. Use Ctrl+F for the Find dialog with regex and highlight-all-matches, or Ctrl+Shift+F for Find in Files with extension filters and a directory.
@@ -92,7 +94,7 @@ Yes. The download page lists a portable ZIP, a portable 7z and a mini-portable 7
 <details>
 <summary>Which installer should I choose?</summary>
 
-notepad++.exe for a normal per-machine install with the Explorer context menu, the MSI for group policy or silent deployment, and the portable builds for USB sticks or locked-down machines. The 32-bit installer exists for old tooling that needs to launch the editor from 32-bit hosts.
+notepad++.exe for a normal per-machine install with the Explorer context menu, the MSI (listed for x64 in 8.9.9.1) for group policy or silent deployment, and the portable builds for USB sticks or locked-down machines. The 32-bit installer exists for old tooling that needs to launch the editor from 32-bit hosts.
 
 </details>
 
@@ -106,7 +108,21 @@ Yes. Each release page lists a GPG signature and SHA-256 digests for the package
 <details>
 <summary>Where can I download Notepad++ 8.9.9.1 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the Notepad++ 8.9.9.1 8.9.9.1 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: notepadpp 2026 free download, notepadpp 2026 download for Windows.
+The official Notepad++ download page lists every 8.9.9.1 package: x64 installer, x64 MSI, 32-bit and ARM64 installers, and portable ZIP/7z archives. Pick the file that matches your Windows architecture and verify its SHA-256 checksum before running it. Requirements, install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>How do I keep my settings when moving to a portable ZIP?</summary>
+
+Copy config.xml, shortcuts.xml and any customized theme from %APPDATA%\Notepad++ (or from your old portable folder) into the extracted folder next to notepad++.exe. Close the editor before copying.
+
+</details>
+
+<details>
+<summary>Where are unsaved tabs backed up?</summary>
+
+Settings -> Preferences -> Backup stores session snapshots in %AppData%\Notepad++\backup by default. Copy surviving files from there after a crash; Backup on save is a separate feature.
 
 </details>
 
