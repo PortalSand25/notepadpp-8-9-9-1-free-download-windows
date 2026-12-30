@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Notepad++ 8.9.9.1 won&#x27;t install or won&#x27;t start — troubleshooting</title>
-<meta name="description" content="Fix SmartScreen warnings, antivirus blocks, admin permissions and broken previous installs for Notepad++ 8.9.9.1.">
+<title>Recover an unsaved Notepad++ tab and fix plugin issues</title>
+<meta name="description" content="Locate session backups, check Plugins Admin updates and distinguish backup on save from temporary copies.">
 <link rel="canonical" href="https://portalsand25.github.io/notepadpp-8-9-9-1-free-download-windows/troubleshooting.html">
 <style>
 :root{color-scheme:light}
@@ -32,20 +32,21 @@ ul.guides li{margin:.45rem 0}
 <div class="paper">
 <nav><a href="index.html"><strong>Notepad++ Guide</strong></a><a href="https://github.com/PortalSand25/notepadpp-8-9-9-1-free-download-windows">View on GitHub</a></nav>
 <main>
-<h1>Notepad++ 8.9.9.1: installer won't run or the app won't start</h1>
-<p class="lead">Most install failures on Windows 10 and 11 come from SmartScreen, missing permissions, a partial previous install or an over-eager antivirus. Work through these checks in order.</p>
-<h2>1. Windows protected your PC (SmartScreen)</h2>
-<p>If Windows shows "Windows protected your PC", choose <strong>More info</strong>, confirm the publisher and app name, then press <strong>Run anyway</strong>. SmartScreen warns about any installer that has not yet built download reputation — it is not proof of a problem.</p>
-<h2>2. Antivirus blocks the installer</h2>
-<p>Check the antivirus quarantine or history panel for the blocked file. If you trust the source, restore it with an exclusion and rerun the installer. Verify the file came from the official source listed on the <a href="index.html">home page</a>.</p>
-<h2>3. Run the installer as administrator</h2>
-<p>Right-click the installer and choose <strong>Run as administrator</strong>. Some steps (services, system folders) need elevation even when your account is an administrator.</p>
-<h2>4. Remove a broken previous install</h2>
-<p>Settings → Apps → Installed apps → find Notepad++ → Uninstall. Restart Windows, then install again. Leftover settings are usually kept in <code>%AppData%</code>; back up that folder before deleting anything.</p>
-<h2>5. The app starts and closes immediately</h2>
-<p>Install current Windows updates and the latest Microsoft Visual C++ Redistributable, then check the application's log folder. Note that the antivirus may be removing a DLL — check its quarantine again.</p>
-<h2>6. Installation is fine but a feature is missing</h2>
-<p>Some features depend on optional components or a different edition. Check the <a href="faq.html">FAQ</a> and the <a href="requirements.html">requirements</a> before reinstalling.</p>
+<h1>Recover an unsaved Notepad++ tab and fix plugin issues</h1>
+<p class="lead">Common checks for Notepad++ 8.9.9.1 on Windows. Change one setting at a time and note the original value so you can roll back.</p>
+<h2>1. Recover an unsaved tab after a crash</h2>
+<p>Notepad++ stores session snapshots in <code>%AppData%\Notepad++\backup</code> when backup is enabled. Open Settings → Preferences → Backup to see the actual folder for your copy, including a portable folder. Close the editor, copy surviving files from that folder to another location, then reopen them. Backup on save is a separate option and does not restore tabs that were never saved. A checksum can confirm a download, but it cannot prove that a file is safe to run — check the publisher page as well.</p>
+<h2>2. Plugins Admin keeps offering an update you already installed</h2>
+<p>Open Plugins → Installed and compare the version with the list in Plugins Admin → Updates. If the new version shows in Installed, the update was applied: restart Notepad++ and press Refresh in the Updates tab. If the entry is still there after a restart, the plugin index has not caught up.</p>
+<h2>3. A plugin is missing or fails to load</h2>
+<p>Open Plugins → Plugins Admin and check the Installed, Incompatible and Deactivated tabs. Confirm the plugin supports your build (x64, 32-bit or ARM64). Reinstall it from Plugins Admin rather than copying DLLs by hand.</p>
+<h2>4. Verify the download before you run it</h2>
+<p>Use the release page listed in Official sources above. Compare the file name, architecture and version, then compare its SHA-256 value with the one published by the Notepad++ project. The project also publishes GPG signatures for its packages.</p>
+<h2>5. Which copy is running: installed or portable?</h2>
+<p>Open ? → Debug Info and read the path under the command line and the settings folder. A file named <code>doLocalConf.xml</code> next to notepad++.exe enables local settings in a writable folder; the installer keeps its settings in %AppData%\Notepad++.</p>
+<h2>6. Settings did not move with the portable ZIP</h2>
+<p>Close the editor and copy <code>config.xml</code>, <code>shortcuts.xml</code> and your edited themes from the old settings folder into the extracted folder next to notepad++.exe. Back up both folders first.</p>
+<p>See also <a href="faq.html">FAQ</a> · <a href="install.html">installation</a> · <a href="index.html">all guides</a></p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/PortalSand25/notepadpp-8-9-9-1-free-download-windows">Repository</a> · <a href="index.html">Home</a></footer>
 </div>
