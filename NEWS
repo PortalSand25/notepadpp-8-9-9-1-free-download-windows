@@ -1,5 +1,0 @@
-== 8.9.9.1 (2026-11-18) ==
-
-- updated codec mappings
-- fixed crash on window resize
-- reduced startup time

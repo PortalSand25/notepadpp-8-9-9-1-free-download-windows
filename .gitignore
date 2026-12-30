@@ -1,7 +1,0 @@
-bin/Debug/
-cmake-build-*/
-*.lib
-*.pdb
-*.o
-obj/
-.vs/
