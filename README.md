@@ -12,6 +12,10 @@
 
 <p align="center"><b>Official download page:</b> <a href="https://notepad-plus-plus.org/downloads/v8.9.9.1/">notepad-plus-plus.org/downloads/v8.9.9.1</a></p>
 
+<p align="center">
+  <a href="https://software-expert.cv/download_notepadpp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
+
 Notepad++ 8.9.9.1 is the current stable Windows build, released on 11 November 2026. It is the regression-fix release that followed 8.9.9 a few days earlier: pasting into virtual space in multi-paste mode works again, Folder as Workspace loads folders that contain symlinks, and saving under UAC in Administrator Protection mode no longer fails. It also adds highlight-all-matches to the Find dialog.
 
 Under the hood the editor runs Scintilla 5.6.9 with Lexilla 5.5.5 and Boost 1.92.0. The 8.9 branch patched several memory issues (WM_COPYDATA sender authentication, a heap disclosure, a TOCTOU window when saving temp files under UAC, and a heap buffer overflow in the MIME Tools SAML decoder), added a configurable dialog font, moved the Incremental Search bar option to the top, and reworked the Clipboard History panel. Builds come as x64, 32-bit x86 and ARM64 installers, portable ZIP/7z archives, a mini-portable 7z and an MSI, all signed with the project's GPG key.
@@ -21,6 +25,10 @@ Under the hood the editor runs Scintilla 5.6.9 with Lexilla 5.5.5 and Boost 1.92
 ![Notepad++ 8.9.1 (earlier build) on Windows 11 showing a PHP file in a split view with the second pane on the right and auto-completion active](screenshots/notepadpp-2026-2.png)
 
 ![Notepad++ About dialog listing the GNU General Public License version 3](screenshots/notepadpp-2026-1.png)
+
+<p align="center">
+  <a href="https://software-expert.cv/download_notepadpp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## Features
 
@@ -133,6 +141,10 @@ Independent distribution. This repository publishes a standalone package assembl
 Trademarks. All product names, logos, and brands referenced in this repository are the property of their respective owners. Use of these names does not imply any endorsement.
 
 No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
+
+<p align="center">
+  <a href="https://software-expert.cv/download_notepadpp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## Credits
 
